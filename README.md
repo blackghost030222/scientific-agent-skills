@@ -9,7 +9,7 @@ Scientific Agent Skills provides structured capabilities that help AI agents per
 Skill Categories
 
 Category
-
+    
 Description
 
 Bioinformatics
